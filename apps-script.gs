@@ -1,5 +1,4 @@
-// Dán vào script.google.com (project mới) đăng nhập bằng tài khoản Google chứa Drive của bạn.
-// Mỗi câu trả lời được thêm vào file responses.json ở thư mục gốc của Drive.
+
 function doPost(e) {
   var d = JSON.parse(e.postData.contents);
   function cut(v) { return String(v == null ? "" : v).slice(0, 500); }
@@ -17,7 +16,7 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
-  // Muốn nhận thêm email thì giữ đoạn dưới, không muốn thì xóa đi
+  
   try {
     MailApp.sendEmail({
       to: "daotrongkhanh5@gmail.com",
